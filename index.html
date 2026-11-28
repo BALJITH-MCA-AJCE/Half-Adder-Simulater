@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Half Adder Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Half Adder Simulator</h1>
+
+    <h2>Inputs</h2>
+
+    <div class="inputs">
+
+        <div class="box">
+            <h3>Input A</h3>
+            <div class="value" id="a">0</div>
+            <button onclick="toggleA()">Toggle A</button>
+        </div>
+
+        <div class="box">
+            <h3>Input B</h3>
+            <div class="value" id="b">0</div>
+            <button onclick="toggleB()">Toggle B</button>
+        </div>
+
+    </div>
+
+    <h2>Outputs</h2>
+
+    <div class="outputs">
+
+        <div class="box">
+            <h3>SUM (XOR)</h3>
+            <div class="value" id="sum">0</div>
+        </div>
+
+        <div class="box">
+            <h3>CARRY (AND)</h3>
+            <div class="value" id="carry">0</div>
+        </div>
+
+        <button onclick="reset()">Reset</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
